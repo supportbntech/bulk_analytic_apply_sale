@@ -1,0 +1,14 @@
+__pycache__
+# sphinx build directories
+_build/
+
+# dotfiles
+.*
+.DS_Store
+!.gitignore
+!.github
+!.mailmap
+# compiled python files
+*.py[co]
+# setup.py egg_info
+*.egg-info
